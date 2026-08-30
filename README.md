@@ -1,3 +1,5 @@
+
+
 # wechat-scrm-admin
 
 开源微信多账号 SCRM 管理系统，面向私域运营、客服协同和消息留痕场景。项目提供 `admin-web` 管理后台和 `backend` 聚合后端，覆盖多账号接入、消息中心、联系人管理、群管理、AI 辅助回复等核心能力，适合作为企业微信运营后台或微信 SCRM 系统的开发基础。
@@ -182,7 +184,7 @@ go run ./cmd/server
 ```bash
 cd admin-web
 pnpm install
-pnpm dev:antd
+pnpm dev
 ```
 
 ### 3. 启动官网
